@@ -1,0 +1,232 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 900"
+     width="1000"
+     height="900">
+
+<title>Impossible Structure Study 03 — Cubes v3.10</title>
+
+<desc>
+An optical study of a cyclic depth contradiction.
+Independent isometric cubes form three chains
+whose apparent order changes at the corners.
+</desc>
+
+<rect width="1000" height="900" fill="#f3f2ef"/>
+
+<defs>
+
+  <!--
+    Each cube has three independent visible
+    surfaces: top, left and right.
+  -->
+
+  <g id="cube">
+
+    <!-- Top surface -->
+    <path
+      d="M0 -52 L-47 -26 L0 0 L47 -26 Z"
+      fill="#939393"/>
+
+    <!-- Left surface -->
+    <path
+      d="M-47 -26 L0 0 L0 54 L-47 28 Z"
+      fill="#c6c6c6"/>
+
+    <!-- Right surface -->
+    <path
+      d="M0 0 L47 -26 L47 28 L0 54 Z"
+      fill="#454545"/>
+
+    <!-- Fine structural edges -->
+    <path
+      d="M0 -52 L-47 -26 L-47 28
+         L0 54 L47 28 L47 -26 Z
+         M-47 -26 L0 0 L47 -26
+         M0 0 L0 54"
+      fill="none"
+      stroke="#4b4b4b"
+      stroke-width="0.55"
+      stroke-linejoin="round"/>
+
+  </g>
+
+  <!--
+    Three local overlap regions.
+    The final one closes the otherwise
+    contradictory depth cycle.
+  -->
+
+  <clipPath id="topOcclusion">
+    <path d="
+      M450 60
+      L585 60
+      L585 252
+      L495 252
+      L450 205 Z"/>
+  </clipPath>
+
+  <clipPath id="rightOcclusion">
+    <rect x="660" y="565"
+          width="180" height="170"/>
+  </clipPath>
+
+  <clipPath id="leftOcclusion">
+    <rect x="170" y="560"
+          width="200" height="180"/>
+  </clipPath>
+
+</defs>
+
+<!-- ====================================
+     RIGHT CHAIN
+     First spatial layer
+     ==================================== -->
+
+<g id="right-chain">
+
+  <g id="cube-r01" transform="translate(500 145)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r02" transform="translate(540 222)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r03" transform="translate(580 299)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r04" transform="translate(620 376)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r05" transform="translate(660 453)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r06" transform="translate(700 530)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r07" transform="translate(740 607)">
+    <use href="#cube"/>
+  </g>
+
+</g>
+
+<!-- ====================================
+     BOTTOM CHAIN
+     Appears in front of right chain
+     ==================================== -->
+
+<g id="bottom-chain">
+
+  <g id="cube-b01" transform="translate(740 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b02" transform="translate(660 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b03" transform="translate(580 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b04" transform="translate(500 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b05" transform="translate(420 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b06" transform="translate(340 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b07" transform="translate(260 650)">
+    <use href="#cube"/>
+  </g>
+
+</g>
+
+<!-- ====================================
+     LEFT CHAIN
+     Appears in front of bottom chain
+     ==================================== -->
+
+<g id="left-chain">
+
+  <g id="cube-l01" transform="translate(260 607)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l02" transform="translate(300 530)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l03" transform="translate(340 453)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l04" transform="translate(380 376)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l05" transform="translate(420 299)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l06" transform="translate(460 222)">
+    <use href="#cube"/>
+  </g>
+
+</g>
+
+<!-- ====================================
+     CYCLIC DEPTH CORRECTIONS
+
+     These are clipped copies of existing
+     cubes, not additional physical cubes.
+
+     Their purpose is to alter the visible
+     overlap order locally.
+     ==================================== -->
+
+<!-- At the top, right appears in front
+     of left, completing the cycle. -->
+
+<g id="top-depth-reversal"
+   clip-path="url(#topOcclusion)">
+
+  <use href="#cube"
+       transform="translate(500 145)"/>
+
+  <use href="#cube"
+       transform="translate(540 222)"/>
+
+</g>
+
+<!-- Local reinforcement of the right corner -->
+
+<g id="right-depth-correction"
+   clip-path="url(#rightOcclusion)">
+
+  <use href="#cube"
+       transform="translate(740 650)"/>
+
+</g>
+
+<!-- Local reinforcement of the left corner -->
+
+<g id="left-depth-correction"
+   clip-path="url(#leftOcclusion)">
+
+  <use href="#cube"
+       transform="translate(260 607)"/>
+
+</g>
+
+</svg>
