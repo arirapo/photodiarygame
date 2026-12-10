@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 900 850"
+     width="900"
+     height="850">
+
+<title>Impossible Structure Study 03 — v3.12</title>
+<desc>
+Segmented triangular structure.
+A geometric study toward a Penrose tribar.
+</desc>
+
+<defs>
+
+  <clipPath id="leftClip">
+    <path d="
+      M450 110
+      L110 660
+      L180 755
+      L338 605
+      L450 385 Z"/>
+  </clipPath>
+
+  <clipPath id="rightClip">
+    <path d="
+      M450 110
+      L555 110
+      L790 660
+      L617 605
+      L450 385 Z"/>
+  </clipPath>
+
+  <clipPath id="bottomClip">
+    <path d="
+      M180 755
+      L720 755
+      L790 660
+      L617 605
+      L338 605 Z"/>
+  </clipPath>
+
+</defs>
+
+<rect width="900" height="850"
+      fill="#f3f2ef"/>
+
+<!-- LEFT STRUCTURE -->
+
+<g id="left-chain">
+
+  <path d="
+    M450 110
+    L110 660
+    L180 755
+    L338 605
+    L450 385 Z"
+    fill="#bbbbbb"/>
+
+  <g clip-path="url(#leftClip)"
+     fill="none"
+     stroke="#858585"
+     stroke-width="1">
+
+    <path id="left-seam-1"
+      d="M382 220 L427.6 429"/>
+    <path id="left-seam-2"
+      d="M314 330 L405.2 473"/>
+    <path id="left-seam-3"
+      d="M246 440 L382.8 517"/>
+    <path id="left-seam-4"
+      d="M178 550 L360.4 561"/>
+
+  </g>
+
+</g>
+
+<!-- RIGHT STRUCTURE -->
+
+<g id="right-chain">
+
+  <path d="
+    M450 110
+    L555 110
+    L790 660
+    L617 605
+    L450 385 Z"
+    fill="#898989"/>
+
+  <g clip-path="url(#rightClip)"
+     fill="none"
+     stroke="#575757"
+     stroke-width="1">
+
+    <path id="right-seam-1"
+      d="M602 220 L483.4 429"/>
+    <path id="right-seam-2"
+      d="M649 330 L516.8 473"/>
+    <path id="right-seam-3"
+      d="M696 440 L550.2 517"/>
+    <path id="right-seam-4"
+      d="M743 550 L583.6 561"/>
+
+  </g>
+
+</g>
+
+<!-- BOTTOM STRUCTURE -->
+
+<g id="bottom-chain">
+
+  <path d="
+    M180 755
+    L720 755
+    L790 660
+    L617 605
+    L338 605 Z"
+    fill="#454545"/>
+
+  <g clip-path="url(#bottomClip)"
+     fill="none"
+     stroke="#737373"
+     stroke-width="1">
+
+    <path id="bottom-seam-1"
+      d="M261 755 L379.85 605"/>
+    <path id="bottom-seam-2"
+      d="M352.8 755 L427.28 605"/>
+    <path id="bottom-seam-3"
+      d="M444.6 755 L474.71 605"/>
+    <path id="bottom-seam-4"
+      d="M536.4 755 L522.14 605"/>
+    <path id="bottom-seam-5"
+      d="M628.2 755 L569.57 605"/>
+
+  </g>
+
+</g>
+
+</svg>
