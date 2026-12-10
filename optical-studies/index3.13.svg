@@ -1,0 +1,189 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1280 1150"
+     width="1280" height="1150">
+
+<title>Impossible Structure Study 03 — Segmented Penrose v3.13</title>
+
+<desc>
+21 independently addressable SVG segments
+form a Penrose tribar.
+</desc>
+
+<rect width="1280" height="1150" fill="#101014"/>
+
+<defs>
+
+  <!-- Three surfaces of the impossible triangle -->
+
+  <path id="redFace"
+    d="M536 384 L630 545 L423 904
+       L1197 904 L1100 1065 L145 1065 Z"/>
+
+  <path id="tealFace"
+    d="M545 70 L938 753 L750 753
+       L536 384 L145 1065 L63 904 Z"/>
+
+  <path id="goldFace"
+    d="M545 70 L716 70 L1197 904
+       L423 904 L510 753 L938 753 Z"/>
+
+  <!-- Red surface: seven vertical segments -->
+
+  <clipPath id="red0">
+    <rect x="0" y="0" width="182.87" height="1150"/>
+  </clipPath>
+  <clipPath id="red1">
+    <rect x="182.86" y="0" width="182.87" height="1150"/>
+  </clipPath>
+  <clipPath id="red2">
+    <rect x="365.71" y="0" width="182.87" height="1150"/>
+  </clipPath>
+  <clipPath id="red3">
+    <rect x="548.57" y="0" width="182.87" height="1150"/>
+  </clipPath>
+  <clipPath id="red4">
+    <rect x="731.43" y="0" width="182.87" height="1150"/>
+  </clipPath>
+  <clipPath id="red5">
+    <rect x="914.29" y="0" width="182.87" height="1150"/>
+  </clipPath>
+  <clipPath id="red6">
+    <rect x="1097.14" y="0" width="182.87" height="1150"/>
+  </clipPath>
+
+  <!-- Teal surface: seven horizontal segments -->
+
+  <clipPath id="teal0">
+    <rect x="0" y="0" width="1280" height="164.30"/>
+  </clipPath>
+  <clipPath id="teal1">
+    <rect x="0" y="164.29" width="1280" height="164.30"/>
+  </clipPath>
+  <clipPath id="teal2">
+    <rect x="0" y="328.57" width="1280" height="164.30"/>
+  </clipPath>
+  <clipPath id="teal3">
+    <rect x="0" y="492.86" width="1280" height="164.30"/>
+  </clipPath>
+  <clipPath id="teal4">
+    <rect x="0" y="657.14" width="1280" height="164.30"/>
+  </clipPath>
+  <clipPath id="teal5">
+    <rect x="0" y="821.43" width="1280" height="164.30"/>
+  </clipPath>
+  <clipPath id="teal6">
+    <rect x="0" y="985.71" width="1280" height="164.30"/>
+  </clipPath>
+
+  <!-- Gold surface: seven horizontal segments -->
+
+  <clipPath id="gold0">
+    <rect x="0" y="0" width="1280" height="164.30"/>
+  </clipPath>
+  <clipPath id="gold1">
+    <rect x="0" y="164.29" width="1280" height="164.30"/>
+  </clipPath>
+  <clipPath id="gold2">
+    <rect x="0" y="328.57" width="1280" height="164.30"/>
+  </clipPath>
+  <clipPath id="gold3">
+    <rect x="0" y="492.86" width="1280" height="164.30"/>
+  </clipPath>
+  <clipPath id="gold4">
+    <rect x="0" y="657.14" width="1280" height="164.30"/>
+  </clipPath>
+  <clipPath id="gold5">
+    <rect x="0" y="821.43" width="1280" height="164.30"/>
+  </clipPath>
+  <clipPath id="gold6">
+    <rect x="0" y="985.71" width="1280" height="164.30"/>
+  </clipPath>
+
+</defs>
+
+<!-- RED SEGMENTS -->
+
+<g id="red-segments">
+
+  <g id="red-01" clip-path="url(#red0)">
+    <use href="#redFace" fill="#C22F26"/>
+  </g>
+  <g id="red-02" clip-path="url(#red1)">
+    <use href="#redFace" fill="#C22F26"/>
+  </g>
+  <g id="red-03" clip-path="url(#red2)">
+    <use href="#redFace" fill="#C22F26"/>
+  </g>
+  <g id="red-04" clip-path="url(#red3)">
+    <use href="#redFace" fill="#C22F26"/>
+  </g>
+  <g id="red-05" clip-path="url(#red4)">
+    <use href="#redFace" fill="#C22F26"/>
+  </g>
+  <g id="red-06" clip-path="url(#red5)">
+    <use href="#redFace" fill="#C22F26"/>
+  </g>
+  <g id="red-07" clip-path="url(#red6)">
+    <use href="#redFace" fill="#C22F26"/>
+  </g>
+
+</g>
+
+<!-- TEAL SEGMENTS -->
+
+<g id="teal-segments">
+
+  <g id="teal-01" clip-path="url(#teal0)">
+    <use href="#tealFace" fill="#278F98"/>
+  </g>
+  <g id="teal-02" clip-path="url(#teal1)">
+    <use href="#tealFace" fill="#278F98"/>
+  </g>
+  <g id="teal-03" clip-path="url(#teal2)">
+    <use href="#tealFace" fill="#278F98"/>
+  </g>
+  <g id="teal-04" clip-path="url(#teal3)">
+    <use href="#tealFace" fill="#278F98"/>
+  </g>
+  <g id="teal-05" clip-path="url(#teal4)">
+    <use href="#tealFace" fill="#278F98"/>
+  </g>
+  <g id="teal-06" clip-path="url(#teal5)">
+    <use href="#tealFace" fill="#278F98"/>
+  </g>
+  <g id="teal-07" clip-path="url(#teal6)">
+    <use href="#tealFace" fill="#278F98"/>
+  </g>
+
+</g>
+
+<!-- GOLD SEGMENTS -->
+
+<g id="gold-segments">
+
+  <g id="gold-01" clip-path="url(#gold0)">
+    <use href="#goldFace" fill="#E8B31C"/>
+  </g>
+  <g id="gold-02" clip-path="url(#gold1)">
+    <use href="#goldFace" fill="#E8B31C"/>
+  </g>
+  <g id="gold-03" clip-path="url(#gold2)">
+    <use href="#goldFace" fill="#E8B31C"/>
+  </g>
+  <g id="gold-04" clip-path="url(#gold3)">
+    <use href="#goldFace" fill="#E8B31C"/>
+  </g>
+  <g id="gold-05" clip-path="url(#gold4)">
+    <use href="#goldFace" fill="#E8B31C"/>
+  </g>
+  <g id="gold-06" clip-path="url(#gold5)">
+    <use href="#goldFace" fill="#E8B31C"/>
+  </g>
+  <g id="gold-07" clip-path="url(#gold6)">
+    <use href="#goldFace" fill="#E8B31C"/>
+  </g>
+
+</g>
+
+</svg>
