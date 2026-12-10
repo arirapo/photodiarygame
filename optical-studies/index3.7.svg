@@ -1,0 +1,106 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 900 930"
+     width="900"
+     height="930">
+
+  <title>Impossible Structure Study 03 — Cubes</title>
+  <desc>
+    Nine independent isometric cubes arranged
+    into a triangular visual structure.
+    Optical Studies — version 3.7.
+  </desc>
+
+  <rect width="900" height="930" fill="#f6f6f6"/>
+
+  <defs>
+    <!--
+      One isometric cube, made of three faces.
+      Each instance below is independently
+      positioned and can later be animated.
+    -->
+
+    <g id="cubeShape">
+      <!-- Top -->
+      <path d="
+        M 0 -88
+        L -70 -45
+        L 0 -2
+        L 70 -45
+        Z"
+        fill="#858585"/>
+
+      <!-- Left face -->
+      <path d="
+        M -70 -45
+        L 0 -2
+        L 0 90
+        L -70 47
+        Z"
+        fill="#b9b9b9"/>
+
+      <!-- Right face -->
+      <path d="
+        M 0 -2
+        L 70 -45
+        L 70 47
+        L 0 90
+        Z"
+        fill="#454545"/>
+    </g>
+  </defs>
+
+  <!-- Upper cube -->
+
+  <g id="cube01">
+    <use href="#cubeShape"
+         transform="translate(450 132)"/>
+  </g>
+
+  <!-- Second row -->
+
+  <g id="cube02">
+    <use href="#cubeShape"
+         transform="translate(345 322)"/>
+  </g>
+
+  <g id="cube03">
+    <use href="#cubeShape"
+         transform="translate(555 322)"/>
+  </g>
+
+  <!-- Third row -->
+
+  <g id="cube04">
+    <use href="#cubeShape"
+         transform="translate(255 512)"/>
+  </g>
+
+  <g id="cube05">
+    <use href="#cubeShape"
+         transform="translate(645 512)"/>
+  </g>
+
+  <!-- Bottom row -->
+
+  <g id="cube06">
+    <use href="#cubeShape"
+         transform="translate(180 706)"/>
+  </g>
+
+  <g id="cube07">
+    <use href="#cubeShape"
+         transform="translate(360 706)"/>
+  </g>
+
+  <g id="cube08">
+    <use href="#cubeShape"
+         transform="translate(540 706)"/>
+  </g>
+
+  <g id="cube09">
+    <use href="#cubeShape"
+         transform="translate(720 706)"/>
+  </g>
+
+</svg>
