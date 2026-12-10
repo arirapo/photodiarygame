@@ -1,0 +1,153 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 900"
+     width="1000" height="900">
+
+<title>Impossible Structure Study 03 — Cubes v3.9</title>
+
+<desc>
+An experimental impossible triangle assembled
+from individual overlapping isometric cubes.
+</desc>
+
+<rect width="1000" height="900" fill="#f3f2ef"/>
+
+<defs>
+
+  <!-- Individual isometric cube -->
+
+  <g id="cube">
+    <path
+      d="M0 -52 L-47 -26 L0 0 L47 -26 Z"
+      fill="#939393"/>
+
+    <path
+      d="M-47 -26 L0 0 L0 54 L-47 28 Z"
+      fill="#c6c6c6"/>
+
+    <path
+      d="M0 0 L47 -26 L47 28 L0 54 Z"
+      fill="#454545"/>
+
+    <path
+      d="M0 -52 L-47 -26 L-47 28
+         L0 54 L47 28 L47 -26 Z"
+      fill="none"
+      stroke="#3b3b3b"
+      stroke-width="0.7"/>
+  </g>
+
+</defs>
+
+<!-- RIGHT SIDE
+     Drawn first, behind the lower chain -->
+
+<g id="right-chain">
+
+  <g id="cube-r1" transform="translate(500 145)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r2" transform="translate(544 225)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r3" transform="translate(588 305)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r4" transform="translate(632 385)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r5" transform="translate(676 465)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r6" transform="translate(720 545)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r7" transform="translate(764 625)">
+    <use href="#cube"/>
+  </g>
+
+</g>
+
+<!-- BOTTOM SIDE
+     This chain covers the right corner -->
+
+<g id="bottom-chain">
+
+  <g id="cube-b1" transform="translate(740 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b2" transform="translate(660 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b3" transform="translate(580 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b4" transform="translate(500 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b5" transform="translate(420 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b6" transform="translate(340 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b7" transform="translate(260 650)">
+    <use href="#cube"/>
+  </g>
+
+</g>
+
+<!-- LEFT SIDE
+     This chain covers the lower-left corner -->
+
+<g id="left-chain">
+
+  <g id="cube-l1" transform="translate(236 625)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l2" transform="translate(280 545)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l3" transform="translate(324 465)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l4" transform="translate(368 385)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l5" transform="translate(412 305)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l6" transform="translate(456 225)">
+    <use href="#cube"/>
+  </g>
+
+</g>
+
+<!-- TOP CORNER
+     Repeated top cube produces the third
+     local overlap in the depth cycle -->
+
+<g id="top-corner">
+  <g id="cube-top" transform="translate(500 145)">
+    <use href="#cube"/>
+  </g>
+</g>
+
+</svg>
