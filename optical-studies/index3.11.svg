@@ -1,0 +1,235 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 850"
+     width="1000"
+     height="850">
+
+<title>
+Impossible Structure Study 03 — Cubes v3.11
+</title>
+
+<desc>
+Eighteen independent isometric cubes arranged
+into a triangular structure. Each corner
+is represented by a single cube.
+</desc>
+
+<rect width="1000"
+      height="850"
+      fill="#f3f2ef"/>
+
+<defs>
+
+  <!--
+  ONE CUBE
+
+  Every cube has its own three-dimensional
+  appearance but shares identical geometry.
+
+  Width: 94 units
+  Height: 106 units
+  -->
+
+  <g id="cube">
+
+    <!-- Top surface -->
+    <path
+      d="
+        M 0 -52
+        L -47 -26
+        L 0 0
+        L 47 -26
+        Z"
+      fill="#949494"/>
+
+    <!-- Left surface -->
+    <path
+      d="
+        M -47 -26
+        L 0 0
+        L 0 54
+        L -47 28
+        Z"
+      fill="#c6c6c6"/>
+
+    <!-- Right surface -->
+    <path
+      d="
+        M 0 0
+        L 47 -26
+        L 47 28
+        L 0 54
+        Z"
+      fill="#454545"/>
+
+    <!-- Edges -->
+    <path
+      d="
+        M 0 -52
+        L -47 -26
+        L -47 28
+        L 0 54
+        L 47 28
+        L 47 -26
+        Z
+
+        M -47 -26
+        L 0 0
+        L 47 -26
+
+        M 0 0
+        L 0 54"
+      fill="none"
+      stroke="#555555"
+      stroke-width="0.5"
+      stroke-linejoin="round"/>
+
+  </g>
+
+</defs>
+
+<!--
+=================================
+RIGHT SIDE
+
+Five intermediate cubes.
+The bottom corner is part of
+the bottom row, not duplicated.
+=================================
+-->
+
+<g id="right-chain">
+
+  <g id="cube-r01"
+     transform="translate(540 225)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r02"
+     transform="translate(580 310)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r03"
+     transform="translate(620 395)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r04"
+     transform="translate(660 480)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-r05"
+     transform="translate(700 565)">
+    <use href="#cube"/>
+  </g>
+
+</g>
+
+<!--
+=================================
+BOTTOM SIDE
+
+Seven cubes including both
+lower corner cubes.
+=================================
+-->
+
+<g id="bottom-chain">
+
+  <g id="cube-b01"
+     transform="translate(260 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b02"
+     transform="translate(340 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b03"
+     transform="translate(420 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b04"
+     transform="translate(500 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b05"
+     transform="translate(580 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b06"
+     transform="translate(660 650)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-b07"
+     transform="translate(740 650)">
+    <use href="#cube"/>
+  </g>
+
+</g>
+
+<!--
+=================================
+LEFT SIDE
+
+Five intermediate cubes.
+The lower corner is already
+included in the bottom row.
+=================================
+-->
+
+<g id="left-chain">
+
+  <g id="cube-l05"
+     transform="translate(300 565)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l04"
+     transform="translate(340 480)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l03"
+     transform="translate(380 395)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l02"
+     transform="translate(420 310)">
+    <use href="#cube"/>
+  </g>
+
+  <g id="cube-l01"
+     transform="translate(460 225)">
+    <use href="#cube"/>
+  </g>
+
+</g>
+
+<!--
+=================================
+TOP CORNER
+
+Only one physical cube.
+No duplicate overlay.
+=================================
+-->
+
+<g id="top-corner">
+
+  <g id="cube-top"
+     transform="translate(500 140)">
+    <use href="#cube"/>
+  </g>
+
+</g>
+
+</svg>
