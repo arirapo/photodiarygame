@@ -1,0 +1,93 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 850"
+     width="1000"
+     height="850">
+
+<title>Impossible Structure Study 03 — Cubes v3.8</title>
+
+<desc>
+Independent isometric cubes arranged along
+three sides of an impossible triangular form.
+Optical Studies — Version 3.8.
+</desc>
+
+<rect width="1000" height="850" fill="#f6f6f6"/>
+
+<defs>
+
+  <g id="cubeShape">
+
+    <!-- Top surface -->
+    <path
+      d="M0 -78 L-65 -40 L0 -2 L65 -40 Z"
+      fill="#858585"/>
+
+    <!-- Left surface -->
+    <path
+      d="M-65 -40 L0 -2 L0 76 L-65 38 Z"
+      fill="#b9b9b9"/>
+
+    <!-- Right surface -->
+    <path
+      d="M0 -2 L65 -40 L65 38 L0 76 Z"
+      fill="#414141"/>
+
+  </g>
+
+</defs>
+
+<!-- TOP -->
+
+<g id="cube01"
+   transform="translate(500 140)">
+  <use href="#cubeShape"/>
+</g>
+
+<!-- SECOND ROW -->
+
+<g id="cube02"
+   transform="translate(395 300)">
+  <use href="#cubeShape"/>
+</g>
+
+<g id="cube03"
+   transform="translate(605 300)">
+  <use href="#cubeShape"/>
+</g>
+
+<!-- THIRD ROW -->
+
+<g id="cube04"
+   transform="translate(290 460)">
+  <use href="#cubeShape"/>
+</g>
+
+<g id="cube05"
+   transform="translate(710 460)">
+  <use href="#cubeShape"/>
+</g>
+
+<!-- BOTTOM ROW -->
+
+<g id="cube06"
+   transform="translate(185 620)">
+  <use href="#cubeShape"/>
+</g>
+
+<g id="cube07"
+   transform="translate(395 620)">
+  <use href="#cubeShape"/>
+</g>
+
+<g id="cube08"
+   transform="translate(605 620)">
+  <use href="#cubeShape"/>
+</g>
+
+<g id="cube09"
+   transform="translate(815 620)">
+  <use href="#cubeShape"/>
+</g>
+
+</svg>
