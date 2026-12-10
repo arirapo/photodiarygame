@@ -1,0 +1,1068 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport"
+ content="width=device-width,initial-scale=1">
+
+<title>Impossible Structure 03 — Morphing Penrose</title>
+
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#111218;
+  --fg:#f1f0eb;
+  --muted:#a3a6b2;
+  --line:#393c47;
+  --accent:#efda80;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--fg);
+  font:15px/1.5 system-ui,-apple-system,sans-serif;
+}
+
+main{
+  max-width:1100px;
+  margin:auto;
+  padding:clamp(16px,3vw,30px);
+}
+
+h1{
+  font-size:clamp(27px,4vw,42px);
+  font-weight:450;
+  margin:5px 0;
+}
+
+small,.subtitle{color:var(--muted)}
+
+small{
+  letter-spacing:.15em;
+  text-transform:uppercase;
+}
+
+.art{
+  margin-top:22px;
+  padding:12px;
+  background:#101014;
+  border-radius:6px;
+  overflow:hidden;
+}
+
+.art svg{
+  display:block;
+  width:100%;
+  max-width:850px;
+  margin:auto;
+}
+
+.controls{
+  display:grid;
+  grid-template-columns:
+    repeat(auto-fit,minmax(190px,1fr));
+  gap:20px;
+  padding:20px;
+  margin-top:20px;
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+
+.field{
+  display:grid;
+  gap:8px;
+  align-content:start;
+}
+
+label{
+  display:flex;
+  justify-content:space-between;
+  color:var(--muted);
+  gap:10px;
+}
+
+output{color:var(--fg)}
+
+select,button{
+  background:#292c35;
+  color:var(--fg);
+  font:inherit;
+  border:1px solid #565b68;
+  border-radius:6px;
+  padding:10px 12px;
+  cursor:pointer;
+}
+
+input[type=range]{
+  width:100%;
+  accent-color:var(--accent);
+}
+
+button:hover{background:#3a3d49}
+
+.buttons{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:18px;
+}
+
+#status{
+  color:var(--accent);
+  min-height:22px;
+  margin-top:14px;
+  font-size:13px;
+}
+
+.note{
+  color:var(--muted);
+  max-width:850px;
+  margin-top:20px;
+}
+
+footer{
+  color:var(--muted);
+  font-size:12px;
+  margin:28px 0;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+  <small>
+    Optical Studies / 003 / Version 3.14
+  </small>
+
+  <h1>Impossible Structure Study 03</h1>
+
+  <p class="subtitle">
+    Morphing Penrose — Sparkling Geometry
+  </p>
+</header>
+
+<div class="art">
+
+<svg id="artwork"
+ xmlns="http://www.w3.org/2000/svg"
+ viewBox="0 0 1280 1150"
+ role="img"
+ aria-label="Animated glowing Penrose triangle">
+
+<defs>
+
+  <!-- Three living light gradients -->
+
+  <linearGradient id="gRed"
+    gradientUnits="userSpaceOnUse"
+    x1="160" y1="450"
+    x2="1000" y2="1100">
+
+    <stop offset="0" stop-color="#f17367"/>
+    <stop offset=".48" stop-color="#c22f26"/>
+    <stop offset="1" stop-color="#711b35"/>
+  </linearGradient>
+
+  <linearGradient id="gTeal"
+    gradientUnits="userSpaceOnUse"
+    x1="200" y1="120"
+    x2="900" y2="950">
+
+    <stop offset="0" stop-color="#50c5d0"/>
+    <stop offset=".46" stop-color="#278f98"/>
+    <stop offset="1" stop-color="#104c65"/>
+  </linearGradient>
+
+  <linearGradient id="gGold"
+    gradientUnits="userSpaceOnUse"
+    x1="560" y1="80"
+    x2="1100" y2="950">
+
+    <stop offset="0" stop-color="#fff0a0"/>
+    <stop offset=".48" stop-color="#e8b31c"/>
+    <stop offset="1" stop-color="#93621c"/>
+  </linearGradient>
+
+  <!-- Soft colored glow -->
+
+  <filter id="colorGlow"
+    x="-25%" y="-25%"
+    width="150%" height="150%">
+
+    <feGaussianBlur
+      stdDeviation="9"/>
+  </filter>
+
+  <!-- Small point glow -->
+
+  <filter id="sparkGlow"
+    x="-200%" y="-200%"
+    width="500%" height="500%">
+
+    <feGaussianBlur
+      stdDeviation="3"/>
+  </filter>
+
+  <!-- Clip for independent sparkles -->
+
+  <clipPath id="triangleClip"
+    clipPathUnits="userSpaceOnUse">
+
+    <path id="clipRed"/>
+    <path id="clipTeal"/>
+    <path id="clipGold"/>
+
+  </clipPath>
+
+</defs>
+
+<rect width="1280" height="1150"
+ fill="#101014"/>
+
+<!-- Glowing silhouette copies -->
+
+<g id="glowLayer"
+ filter="url(#colorGlow)"
+ opacity=".35">
+
+  <path id="glowRed"
+    fill="#c22f26"/>
+
+  <path id="glowTeal"
+    fill="#278f98"/>
+
+  <path id="glowGold"
+    fill="#e8b31c"/>
+
+</g>
+
+<!-- The actual Penrose surfaces -->
+
+<g id="structure">
+
+  <path id="redFace"
+    fill="url(#gRed)"/>
+
+  <path id="tealFace"
+    fill="url(#gTeal)"/>
+
+  <path id="goldFace"
+    fill="url(#gGold)"/>
+
+</g>
+
+<!-- Sparkles stay inside the surfaces -->
+
+<g clip-path="url(#triangleClip)">
+  <g id="sparkles"></g>
+</g>
+
+</svg>
+</div>
+
+<section class="controls">
+
+  <div class="field">
+    <label for="mode">
+      Animation
+    </label>
+
+    <select id="mode">
+      <option value="all">
+        Morph + Sparkle
+      </option>
+      <option value="morph">
+        Morph Only
+      </option>
+      <option value="light">
+        Living Light
+      </option>
+      <option value="static">
+        Static
+      </option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="speed">
+      Animation period
+      <output id="speedValue">18 s</output>
+    </label>
+
+    <input id="speed" type="range"
+      min="4" max="60" value="18">
+  </div>
+
+  <div class="field">
+    <label for="morph">
+      Morph intensity
+      <output id="morphValue">25 %</output>
+    </label>
+
+    <input id="morph" type="range"
+      min="0" max="100" value="25">
+  </div>
+
+  <div class="field">
+    <label for="glow">
+      Surface glow
+      <output id="glowValue">35 %</output>
+    </label>
+
+    <input id="glow" type="range"
+      min="0" max="100" value="35">
+  </div>
+
+  <div class="field">
+    <label for="sparkleCount">
+      Sparkle density
+      <output id="sparkleValue">55</output>
+    </label>
+
+    <input id="sparkleCount" type="range"
+      min="0" max="150" value="55">
+  </div>
+
+  <div class="field">
+    <label for="sparkleSize">
+      Sparkle size
+      <output id="sparkleSizeValue">4</output>
+    </label>
+
+    <input id="sparkleSize" type="range"
+      min="1" max="12" value="4">
+  </div>
+
+  <div class="field">
+    <label for="hold">
+      Original geometry hold
+      <output id="holdValue">20 %</output>
+    </label>
+
+    <input id="hold" type="range"
+      min="0" max="60" value="20">
+  </div>
+
+</section>
+
+<div class="buttons">
+
+  <button id="toggle">
+    Pause
+  </button>
+
+  <button id="original">
+    Show Original
+  </button>
+
+  <button id="restart">
+    Restart
+  </button>
+
+  <button id="newSparkles">
+    New Sparkles
+  </button>
+
+  <button id="exportSvg">
+    Export SVG
+  </button>
+
+  <button id="reset">
+    Reset
+  </button>
+
+</div>
+
+<p id="status" role="status"></p>
+
+<p class="note">
+  A segmented Penrose structure evolves
+  through subtle geometric displacement,
+  living color and spontaneous light.
+  The impossible form periodically
+  returns to its original geometry.
+</p>
+
+<p class="note">
+  Based on Optical Studies 03, version 3.13.
+  The original SVG remains unchanged.
+</p>
+
+<footer>
+  Optical Studies · Study 03 / v3.14
+  <br>
+  SVG · Generative Geometry · Living Light
+</footer>
+
+</main>
+
+<script>
+(() => {
+'use strict';
+
+const NS="http://www.w3.org/2000/svg";
+const $=id=>document.getElementById(id);
+
+// =====================================
+// ORIGINAL PENROSE GEOMETRY
+// Version 3.13 — unchanged coordinates
+// =====================================
+
+const faces = {
+
+  red: [
+    [536,384],
+    [630,545],
+    [423,904],
+    [1197,904],
+    [1100,1065],
+    [145,1065]
+  ],
+
+  teal: [
+    [545,70],
+    [938,753],
+    [750,753],
+    [536,384],
+    [145,1065],
+    [63,904]
+  ],
+
+  gold: [
+    [545,70],
+    [716,70],
+    [1197,904],
+    [423,904],
+    [510,753],
+    [938,753]
+  ]
+};
+
+const faceNames=["red","teal","gold"];
+
+const gradients=[
+  $("gRed"),
+  $("gTeal"),
+  $("gGold")
+];
+
+const gradientDefaults=gradients.map(g=>({
+  x1:+g.getAttribute("x1"),
+  y1:+g.getAttribute("y1"),
+  x2:+g.getAttribute("x2"),
+  y2:+g.getAttribute("y2")
+}));
+
+let elapsed=0;
+let lastTime=null;
+let running=true;
+let originalPinned=false;
+
+let sparkles=[];
+
+// =====================================
+// SVG ELEMENT HELPERS
+// =====================================
+
+function svgNode(tag,attrs,parent){
+
+  const el=document.createElementNS(NS,tag);
+
+  for(const [key,value]
+      of Object.entries(attrs)){
+
+    el.setAttribute(key,value);
+  }
+
+  parent.append(el);
+  return el;
+}
+
+function pathFromPoints(points){
+
+  return points.map((p,i)=>
+    (i===0?"M":"L")+
+    p[0].toFixed(3)+" "+
+    p[1].toFixed(3)
+  ).join(" ")+" Z";
+}
+
+// =====================================
+// MORPHING GEOMETRY
+// Shared vertices receive the same
+// displacement on every surface.
+// =====================================
+
+function vertexOffset(x,y,phase,amount){
+
+  const dx =
+    Math.sin(
+      phase + x*.007 + y*.003
+    ) * amount;
+
+  const dy =
+    Math.cos(
+      phase*.87 + x*.003 + y*.009
+    ) * amount*.7;
+
+  return [dx,dy];
+}
+
+function morphFace(points,phase,amount){
+
+  return points.map(([x,y])=>{
+
+    const offset=
+      vertexOffset(x,y,phase,amount);
+
+    return [
+      x+offset[0],
+      y+offset[1]
+    ];
+
+  });
+}
+
+// =====================================
+// RENDER GEOMETRY
+// =====================================
+
+function renderGeometry(phase,amount){
+
+  faceNames.forEach(name=>{
+
+    const points=
+      amount===0
+        ? faces[name]
+        : morphFace(
+            faces[name],
+            phase,
+            amount
+          );
+
+    const d=pathFromPoints(points);
+
+    $(name+"Face").setAttribute("d",d);
+
+    const glowId=
+      "glow"+name[0].toUpperCase()+
+      name.slice(1);
+
+    $(glowId).setAttribute("d",d);
+
+    const clipId=
+      "clip"+name[0].toUpperCase()+
+      name.slice(1);
+
+    $(clipId).setAttribute("d",d);
+
+  });
+}
+
+// =====================================
+// LIVING LIGHT
+// =====================================
+
+function renderLight(phase,intensity){
+
+  gradients.forEach((g,i)=>{
+
+    const d=gradientDefaults[i];
+
+    const dx=
+      Math.sin(phase+i*1.7)
+      *intensity*130;
+
+    const dy=
+      Math.cos(phase*.75+i*1.3)
+      *intensity*90;
+
+    g.setAttribute(
+      "x1",(d.x1+dx).toFixed(2)
+    );
+
+    g.setAttribute(
+      "x2",(d.x2+dx).toFixed(2)
+    );
+
+    g.setAttribute(
+      "y1",(d.y1+dy).toFixed(2)
+    );
+
+    g.setAttribute(
+      "y2",(d.y2+dy).toFixed(2)
+    );
+
+  });
+}
+
+// =====================================
+// SPARKLE GENERATION
+// =====================================
+
+function pointInPolygon(x,y,polygon){
+
+  let inside=false;
+
+  for(let i=0,j=polygon.length-1;
+      i<polygon.length;j=i++){
+
+    const xi=polygon[i][0];
+    const yi=polygon[i][1];
+
+    const xj=polygon[j][0];
+    const yj=polygon[j][1];
+
+    const intersect=
+      ((yi>y)!==(yj>y)) &&
+      (x<(xj-xi)*(y-yi)/
+       (yj-yi)+xi);
+
+    if(intersect) inside=!inside;
+  }
+
+  return inside;
+}
+
+function insideStructure(x,y){
+
+  return faceNames.some(name=>
+    pointInPolygon(x,y,faces[name])
+  );
+}
+
+function createSparkles(){
+
+  $("sparkles").replaceChildren();
+  sparkles=[];
+
+  const count=
+    Number($("sparkleCount").value);
+
+  for(let i=0;i<count;i++){
+
+    let x,y;
+    let attempts=0;
+
+    do{
+      x=40+Math.random()*1160;
+      y=50+Math.random()*1050;
+      attempts++;
+    }while(
+      !insideStructure(x,y) &&
+      attempts<500
+    );
+
+    if(!insideStructure(x,y)) continue;
+
+    const g=svgNode(
+      "g",
+      {
+        transform:`translate(${x} ${y})`,
+        opacity:"0"
+      },
+      $("sparkles")
+    );
+
+    svgNode(
+      "circle",
+      {
+        cx:0,cy:0,r:9,
+        fill:"#fff1a3",
+        opacity:".5",
+        filter:"url(#sparkGlow)"
+      },
+      g
+    );
+
+    const star=svgNode(
+      "path",
+      {
+        d:"M-7 0 H7 M0 -7 V7",
+        stroke:"#ffffff",
+        "stroke-width":"1.5",
+        "stroke-linecap":"round",
+        fill:"none"
+      },
+      g
+    );
+
+    svgNode(
+      "circle",
+      {
+        cx:0,cy:0,r:1.5,
+        fill:"#ffffff"
+      },
+      g
+    );
+
+    sparkles.push({
+      element:g,
+      star,
+      x,y,
+      phase:Math.random()*Math.PI*2,
+      speed:.5+Math.random()*2.5,
+      size:.5+Math.random()*1.5
+    });
+
+  }
+}
+
+// =====================================
+// SPARKLE ANIMATION
+// =====================================
+
+function renderSparkles(time,enabled){
+
+  const baseSize=
+    Number($("sparkleSize").value)/4;
+
+  sparkles.forEach(s=>{
+
+    const wave=
+      Math.sin(time*s.speed+s.phase);
+
+    // Only the brightest portion
+    // of each cycle becomes visible.
+
+    const brightness=
+      enabled
+        ? Math.pow(
+            Math.max(0,wave),5
+          )
+        : 0;
+
+    s.element.setAttribute(
+      "opacity",
+      brightness.toFixed(3)
+    );
+
+    const scale=
+      baseSize*s.size*
+      (.6+brightness*.8);
+
+    s.star.setAttribute(
+      "transform",
+      `scale(${scale.toFixed(3)})`
+    );
+
+  });
+}
+
+// =====================================
+// ANIMATION CYCLE
+// =====================================
+
+function smooth(t){
+
+  t=Math.max(0,Math.min(1,t));
+
+  return t*t*(3-2*t);
+}
+
+function morphEnvelope(progress){
+
+  const hold=
+    Number($("hold").value)/100;
+
+  const active=1-hold;
+
+  if(active<=0) return 0;
+
+  const p=progress/active;
+
+  if(p>=1) return 0;
+
+  // Begins and ends in original form.
+  // Middle of the cycle is distorted.
+
+  return Math.sin(Math.PI*p)**2;
+}
+
+function render(){
+
+  const mode=$("mode").value;
+
+  const duration=
+    Number($("speed").value);
+
+  const time=elapsed/1000;
+
+  const progress=
+    (time%duration)/duration;
+
+  const phase=
+    time*2*Math.PI/duration;
+
+  let morphAmount=0;
+
+  if(
+    mode==="all" ||
+    mode==="morph"
+  ){
+
+    morphAmount=
+      morphEnvelope(progress)*
+      Number($("morph").value)*.4;
+
+  }
+
+  if(originalPinned) morphAmount=0;
+
+  renderGeometry(
+    phase,
+    morphAmount
+  );
+
+  const lightEnabled=
+    mode!=="static";
+
+  renderLight(
+    phase,
+    originalPinned ? 0 :
+    (lightEnabled
+      ? Number($("glow").value)/100
+      : 0)
+  );
+
+  $("glowLayer").setAttribute(
+    "opacity",
+    (
+      Number($("glow").value)/100*.8
+    ).toFixed(3)
+  );
+
+  renderSparkles(
+    time,
+    !originalPinned &&
+    mode==="all"
+  );
+}
+
+function tick(now){
+
+  if(lastTime===null) lastTime=now;
+
+  const dt=Math.min(100,now-lastTime);
+  lastTime=now;
+
+  if(running && !originalPinned){
+    elapsed+=dt;
+  }
+
+  render();
+
+  requestAnimationFrame(tick);
+}
+
+// =====================================
+// PLAYBACK
+// =====================================
+
+function updateButton(){
+
+  $("toggle").textContent=
+    running && !originalPinned
+      ? "Pause"
+      : "Resume";
+}
+
+$("toggle").onclick=()=>{
+
+  if(originalPinned){
+    originalPinned=false;
+    running=true;
+  }else{
+    running=!running;
+  }
+
+  updateButton();
+};
+
+$("original").onclick=()=>{
+
+  originalPinned=true;
+  running=false;
+
+  renderGeometry(0,0);
+  renderLight(0,0);
+  renderSparkles(0,false);
+
+  updateButton();
+
+  $("status").textContent=
+    "Original Penrose geometry restored.";
+};
+
+$("restart").onclick=()=>{
+
+  elapsed=0;
+  lastTime=null;
+
+  originalPinned=false;
+  running=true;
+
+  updateButton();
+  render();
+};
+
+$("newSparkles").onclick=()=>{
+
+  createSparkles();
+  render();
+};
+
+// =====================================
+// CONTROLS
+// =====================================
+
+function updateLabels(){
+
+  $("speedValue").textContent=
+    $("speed").value+" s";
+
+  $("morphValue").textContent=
+    $("morph").value+" %";
+
+  $("glowValue").textContent=
+    $("glow").value+" %";
+
+  $("sparkleValue").textContent=
+    $("sparkleCount").value;
+
+  $("sparkleSizeValue").textContent=
+    $("sparkleSize").value;
+
+  $("holdValue").textContent=
+    $("hold").value+" %";
+}
+
+for(const id of [
+  "speed","morph","glow",
+  "sparkleCount","sparkleSize",
+  "hold","mode"
+]){
+
+  $(id).addEventListener(
+    "input",()=>{
+
+      updateLabels();
+
+      if(id==="sparkleCount"){
+        createSparkles();
+      }
+
+      render();
+    }
+  );
+}
+
+// =====================================
+// EXPORT CURRENT SVG
+// =====================================
+
+function download(blob,filename){
+
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement("a");
+
+  a.href=url;
+  a.download=filename;
+
+  document.body.append(a);
+  a.click();
+  a.remove();
+
+  setTimeout(
+    ()=>URL.revokeObjectURL(url),
+    3000
+  );
+}
+
+$("exportSvg").onclick=()=>{
+
+  const clone=
+    $("artwork").cloneNode(true);
+
+  clone.setAttribute(
+    "xmlns",NS
+  );
+
+  clone.setAttribute("width","1280");
+  clone.setAttribute("height","1150");
+
+  const xml=
+    new XMLSerializer()
+      .serializeToString(clone);
+
+  download(
+    new Blob(
+      [xml],
+      {type:"image/svg+xml;charset=utf-8"}
+    ),
+    "morphing-penrose-03-v3.14.svg"
+  );
+
+  $("status").textContent=
+    "Current SVG frame exported.";
+};
+
+// =====================================
+// RESET
+// =====================================
+
+$("reset").onclick=()=>{
+
+  $("mode").value="all";
+  $("speed").value=18;
+  $("morph").value=25;
+  $("glow").value=35;
+  $("sparkleCount").value=55;
+  $("sparkleSize").value=4;
+  $("hold").value=20;
+
+  elapsed=0;
+  lastTime=null;
+
+  running=true;
+  originalPinned=false;
+
+  createSparkles();
+  updateLabels();
+  updateButton();
+  render();
+
+  $("status").textContent=
+    "Settings reset.";
+};
+
+// =====================================
+// START
+// =====================================
+
+updateLabels();
+createSparkles();
+
+if(
+  matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches
+){
+  running=false;
+}
+
+updateButton();
+render();
+requestAnimationFrame(tick);
+
+})();
+</script>
+
+</body>
+</html>
